@@ -1,0 +1,10 @@
+power bi -
+1. load data from database
+2. create measure
+3. new card visualize- #create multiple card at once
+4. create chart
+5. create slicer
+6. save it
+7. create a report
+8. create a presentation( ai tool gamma)
+9. present it
